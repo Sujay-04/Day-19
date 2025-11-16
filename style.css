@@ -1,0 +1,176 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: Milo;
+    src: url(./Metropolis-Regular.otf);
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: Milo;
+}
+main{
+    height: 100%;
+    width: 100%;
+    
+    display: grid;
+    grid-template-columns:1fr 1fr;
+    grid-template-rows: 80px 1fr;
+    grid-template-areas: "nav nav" "sec1 sec2";
+}
+nav{
+    
+    grid-area: nav ;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#nav1{
+    display: flex;
+}
+#nav1 i{
+    font-size: 30px;
+    font-weight: 900;
+    color: #8d8fd4;
+    
+}
+#nav3 a{
+     text-decoration: none;
+    color: rgb(66, 65, 65);
+    font-weight: 700;
+    padding-right: 10px;
+    
+}
+#nav3{
+    display: flex;
+    align-items: center;
+    
+}
+#nav3 button{
+    padding: 10px;
+    border-radius: 50px;
+    font-size: 15px;
+    background-color: #232739;
+    color: white;
+    border: transparent;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 100;
+    
+}
+#nav3 button i{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: #8d8fd4;
+    color: #232739;
+    font-size: 20px;
+}
+
+#nav2 #home a{
+    text-decoration: none;
+    color: rgb(66, 65, 65);
+    font-weight: 700;
+    padding-left: 30px;
+}
+#sec1{
+    margin-top: 20px;
+    grid-area: sec1;
+    margin-left: 20px;
+}
+#sec2{
+   margin: 20px;
+    grid-area: sec2;
+    
+}
+#sec2 #sec3{
+    height: 45vh;
+    background-color: aqua;
+    padding: 20px;
+    border-radius: 50px;
+    background-image: url(https://images.unsplash.com/photo-1655635131672-69bdb6bd18a3?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    
+}
+#sec4 {
+    display: flex;
+}
+#sec5{
+    height: 40vh;
+    width: 25vw;
+    background-image: url(https://xfactr.ai/wp-content/uploads/2024/12/pexels-googledeepmind-17485013.jpg);
+    border-radius: 50px;
+    background-position: center;
+    background-size: cover;
+    margin-top: 20px;
+    margin-right: 20px;
+}
+#sec6{
+    height: 40vh;
+    width: 25vw;
+    background-image: url(https://tuomyclassroom.com/wp-content/uploads/2023/06/mind.jpg);
+    border-radius: 50px;
+    background-position: center;
+    background-size: cover;
+    margin-top: 20px;
+}
+
+#head img{
+    object-fit: cover;
+    object-position:bottom;
+    border-radius: 50px;
+    overflow: hidden;
+    height: 70px;
+    width: 200px;
+    border: transparent;
+}
+#head h1{
+    font-size: 100px;
+    font-weight: 200;
+    
+
+}
+.how-btn {
+    border-radius: 50px;
+    height: 70px;
+    width: 300px;
+    font-size: 18px;
+    transform: translateY(-20px);
+    background-color: transparent;
+    
+}
+#head .Contact {
+    padding: 16px;
+    border-radius: 50px;
+    font-size: 15px;
+    background-color: #1d2239;
+    color: white;
+    border: transparent;
+    cursor:grab;
+}
+#head a{
+    color:  #1d2239;
+    margin-left: 20px;
+}
+#mid{
+    margin-top: 250px;
+    margin-right: 40%;
+}
+footer a{
+    text-decoration: none;
+    font-size: 30px;
+    color: #1d2239;
+    font-weight: 900;
+    padding-right: 70px;
+    
+}
+footer{
+    margin-top: 30px;
+}
